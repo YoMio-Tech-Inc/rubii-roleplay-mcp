@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.YoMio-Tech-Inc/rubii-roleplay-mcp",
+  "description": "Local MCP server for Character Card V2/V3 validation, roleplay context budgeting, safe HTML/CSS status-bar regex templates, and character prompt linting.",
+  "repository": {
+    "url": "https://github.com/YoMio-Tech-Inc/rubii-roleplay-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "rubii-roleplay-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "name": "rubii-roleplay-mcp",
+  "version": "1.0.0",
+  "description": "Official local Model Context Protocol (MCP) server for AI character card validation, roleplay context budgeting, safe HTML/CSS status-bar regex generation, and prompt linting — by Rubii AI.",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "roleplay",
+    "character-card",
+    "chara-card-v2",
+    "chara-card-v3",
+    "sillytavern",
+    "regex",
+    "interactive-storytelling",
+    "rubii-ai"
+  ],
+  "homepage": "https://github.com/YoMio-Tech-Inc/rubii-roleplay-mcp#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YoMio-Tech-Inc/rubii-roleplay-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YoMio-Tech-Inc/rubii-roleplay-mcp/issues"
+  },
+  "license": "MIT",
+  "author": "YoMio Tech Inc. (Rubii AI Team) <opensource@rubii.ai>",
+  "type": "module",
+  "main": "./dist/server.js",
+  "types": "./dist/server.d.ts",
+  "bin": {
+    "rubii-roleplay-mcp": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md",
+    "server.json",
+    "smithery.yaml"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && chmod +x dist/index.js",
+    "start": "node dist/index.js",
+    "test": "npm run build && tsc -p tsconfig.test.json && node --test dist-test/test/*.test.js",
+    "typecheck": "tsc --noEmit -p tsconfig.test.json",
+    "clean": "rm -rf dist dist-test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.3"
+  }
+}
