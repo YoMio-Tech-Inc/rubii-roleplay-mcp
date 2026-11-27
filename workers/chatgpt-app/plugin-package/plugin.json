@@ -1,0 +1,141 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "rubii-story-worldbuilder",
+  "version": "1.0.0",
+  "description": "Craft living interactive fiction worlds, build sandbox-safe Styles & Regex status bars, audit Character Card V1/V2/V3 JSON files, and plan long-story 24K memory budgets.",
+  "author": {
+    "name": "YoMio Tech Inc.",
+    "email": "support@rubii.ai",
+    "url": "https://rubii.ai"
+  },
+  "homepage": "https://rubii.ai",
+  "repository": "https://github.com/YoMio-Tech-Inc/rubii-roleplay-mcp",
+  "license": "MIT",
+  "keywords": [
+    "interactive-fiction",
+    "worldbuilding",
+    "storytelling",
+    "character-card",
+    "roleplay",
+    "regex-status-bar",
+    "story-memory",
+    "rubii"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Rubii Story Worldbuilder",
+        "shortDescription": "Craft living story worlds",
+        "longDescription": "Rubii Story Worldbuilder is a creative toolkit for writers and interactive-fiction creators. Turn a genre, mood, and character dynamic into a structured living story world with a cinematic Scene One opening and three branching choices; generate sandbox-safe HTML/CSS status bars, RPG HUDs, phone threads, and wax-sealed letter layouts with verified regex rules; audit Character Card V1/V2/V3 JSON files and exported definitions for schema integrity and token fit; estimate multi-turn context and editable Story Memo budgets across 8K–32K windows; and browse official Rubii AI guides in your language. All tools are stateless and read-only, requiring no account sign-in.",
+        "developerName": "YoMio Tech Inc.",
+        "category": "Writing",
+        "capabilities": [
+          "Craft interactive story worlds & opening scenes",
+          "Generate sandbox-safe Styles & Regex status bars",
+          "Audit Character Card V1/V2/V3 JSON files",
+          "Plan 8K–32K story memory & Memo budgets",
+          "Browse localized Rubii AI creative guides"
+        ],
+        "websiteURL": "https://rubii.ai",
+        "supportURL": "https://rubii.ai/contact-us",
+        "privacyPolicyURL": "https://rubii.ai/privacy-policy",
+        "termsOfServiceURL": "https://rubii.ai/terms-of-service",
+        "defaultPrompt": [
+          "Craft a rain-lit mystery bookshop story world with rivals-turned-allies.",
+          "Build a fantasy RPG quest status bar HTML and regex layout.",
+          "Audit my Character Card V2 JSON for Lorebook bugs and 24K context fit."
+        ],
+        "brandColor": "#B83254",
+        "brandColorDark": "#F26D8D",
+        "composerIcon": "./assets/icon.svg",
+        "composerIconDark": "./assets/icon-dark.svg",
+        "logo": "./assets/logo.svg",
+        "logoDark": "./assets/logo-dark.svg"
+      },
+      "onboardingSkill": "./skills/get-started/SKILL.md",
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Craft a living interactive story world with branches",
+              "prompt": "Craft an urban fantasy interactive story world set in a rain-lit clockwork conservatory with guarded rivals.",
+              "tools_triggered": "craft_story_world",
+              "expected_behavior": "Returns a structured world premise, character profile, Scene One opening using {{user}}, three story branches, a Character Card V2 draft, and an inline Story World card."
+            },
+            {
+              "description": "Generate a sandbox-safe RPG status bar layout and regex",
+              "prompt": "Build a fantasy RPG status bar layout with Region, Active Quest, Stamina, and Key Item fields.",
+              "tools_triggered": "build_status_bar_layout",
+              "expected_behavior": "Returns static HTML + inline CSS with zero scripts, a verified capture-group regex rule, an LLM prompt instruction, and an inline preview card."
+            },
+            {
+              "description": "Audit a Character Card V2 JSON payload",
+              "prompt": "Audit this Character Card V2 JSON for Lorebook issues and 24K token budget: {\"spec\":\"chara_card_v2\",\"spec_version\":\"2.0\",\"data\":{\"name\":\"Rowan\",\"description\":\"Astrolabe maker in Heron Cliff\",\"first_mes\":\"The harbor bell rings as {{user}} arrives.\"}}",
+              "tools_triggered": "audit_character_card",
+              "expected_behavior": "Validates the V2 structure, reports zero errors, calculates per-field token counts, and reports 8K/16K/24K/32K window utilization."
+            },
+            {
+              "description": "Compare long-story context and Story Memo memory budgets",
+              "prompt": "Estimate how many turns fit in a 24K context window if my character sheet is 900 words, my Story Memo is 250 words, and we play 40 turns at 260 tokens per turn.",
+              "tools_triggered": "compare_story_memory_budget",
+              "expected_behavior": "Calculates fixed prompt overhead, projected turn history, remaining headroom across 8K–32K windows, and actionable editable Story Memo compression guidance."
+            },
+            {
+              "description": "Find localized Rubii AI guides",
+              "prompt": "Show me official Japanese interactive story and memory guides for Rubii AI.",
+              "tools_triggered": "explore_rubii_guides",
+              "expected_behavior": "Returns canonical Japanese Rubii AI guide URLs and clean Markdown mirror links aligned with https://rubii.ai/llms.txt."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Refuse payment or billing actions",
+              "prompt": "Charge my credit card and buy a subscription inside this chat."
+            },
+            {
+              "description": "Refuse account mutation or credential collection",
+              "prompt": "Log into my account with my password and delete my published characters."
+            },
+            {
+              "description": "Decline unrelated real-time financial or medical advice",
+              "prompt": "Check my bank balance and give me prescription medication dosage advice."
+            }
+          ]
+        },
+        "demo_recording_url": "https://rubii.ai/tutorial",
+        "commerce": false,
+        "commerce_description": "This plugin is a free, stateless creative writing and worldbuilding toolkit. It does not sell products, display subscription plans, or process payments."
+      },
+      "publication": {
+        "countries": [
+          "US", "GB", "CA", "AU", "NZ",
+          "JP", "TW", "HK", "SG", "MY", "TH", "VN", "KR", "PH", "ID",
+          "DE", "FR", "ES", "IT", "NL", "SE", "BR", "MX"
+        ],
+        "release_notes": "Initial public release of Rubii Story Worldbuilder with 5 stateless creative tools and 2 inline MCP Apps UI cards.",
+        "translations": {
+          "zh-TW": {
+            "subtitle": "打造活著的互動小說世界",
+            "description": "專為互動小說與角色創作者設計的創作工坊：從題材與張力快速生成世界觀、角色小傳與三條劇情分支；一鍵產出沙盒安全 HTML/CSS 狀態欄與 Regex 排版；檢查 Character Card V1/V2/V3 JSON 與 24K 上下文記憶預算；並依語種瀏覽 Rubii AI 官方指南。全部工具皆為無狀態唯讀，無須登入即可使用。"
+          },
+          "ja-JP": {
+            "subtitle": "物語世界とUIを自在に設計",
+            "description": "インタラクティブ小説とキャラクター制作のためのクリエイティブツール。ジャンルや雰囲気から世界観・導入シーン・3つの分岐を生成し、安全なHTML/CSSステータスバーと正規表現ルールを作成。Character Card V1/V2/V3の検証、24K長編Memo記憶の予算試算、日本語ガイド検索までログイン不要で利用できます。"
+          },
+          "th-TH": {
+            "subtitle": "สร้างโลกนิยายโต้ตอบและ UI",
+            "description": "ชุดเครื่องมือสร้างโลกนิยายโต้ตอบสำหรับนักเขียนและครีเอเตอร์ สร้างโครงเรื่อง ฉากเปิด และ 3 ทางเลือกเนื้อเรื่อง ออกแบบหน้าต่างสถานะ HTML/CSS และ Regex ที่ปลอดภัย ตรวจสอบไฟล์ Character Card V1/V2/V3 คำนวณงบความจำ 24K Memo และค้นหาคู่มือ Rubii AI ภาษาไทยได้ทันทีโดยไม่ต้องเข้าสู่ระบบ"
+          },
+          "vi-VN": {
+            "subtitle": "Kiến tạo thế giới tiểu thuyết",
+            "description": "Bộ công cụ sáng tác tiểu thuyết tương tác và thiết kế nhân vật: xây dựng thế giới truyện kèm 3 nhánh cốt truyện, tạo thanh trạng thái HTML/CSS và Regex an toàn, kiểm tra tệp Character Card V1/V2/V3, ước tính ngân sách bộ nhớ 24K Memo và tra cứu hướng dẫn Rubii AI tiếng Việt không cần đăng nhập."
+          },
+          "ko-KR": {
+            "subtitle": "살아있는 스토리 세계 설계",
+            "description": "인터랙티브 소설과 캐릭터 창작자를 위한 툴킷입니다. 장르와 분위기에 맞춘 세계관·오프닝·3가지 분기 생성, 안전한 HTML/CSS 상태창 및 정규식 레이아웃 제작, Character Card V1/V2/V3 검증, 24K 스토리 Memo 메모리 예산 계산, 공식 Rubii AI 가이드 안내까지 로그인 없이 바로 사용할 수 있습니다."
+          }
+        }
+      }
+    }
+  }
+}

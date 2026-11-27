@@ -1,0 +1,21 @@
+name = "rubii-story-worldbuilder"
+main = "src/index.ts"
+compatibility_date = "2026-09-28"
+workers_dev = true
+
+[observability]
+enabled = true
+
+[vars]
+APP_NAME = "Rubii Story Worldbuilder"
+APP_VERSION = "1.0.0"
+CANONICAL_SITE_URL = "https://rubii.ai"
+
+# After binding the custom domain in Cloudflare DNS / Workers dashboard, uncomment:
+[[routes]]
+pattern = "mcp.rubii.ai"
+custom_domain = true
+
+# Configure OpenAI domain verification challenge token as a Worker secret:
+#   wrangler secret put OPENAI_APPS_CHALLENGE
+# This serves the exact token at https://mcp.rubii.ai/.well-known/openai-apps-challenge

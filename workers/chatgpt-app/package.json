@@ -1,0 +1,24 @@
+{
+  "name": "rubii-story-worldbuilder",
+  "version": "1.0.0",
+  "description": "Rubii Story Worldbuilder — Stateless Remote Streamable HTTP MCP Server & ChatGPT Apps SDK (MCP Apps) Widget Worker for Cloudflare Workers.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build:test": "tsc -p tsconfig.test.json",
+    "test": "npm run build:test && node --test dist-test/test/*.test.js",
+    "dev": "wrangler dev --port 8787",
+    "deploy": "wrangler deploy",
+    "package:plugin": "python3 -c \"import os,zipfile; z=zipfile.ZipFile('rubii-story-worldbuilder-plugin.zip','w',zipfile.ZIP_DEFLATED); [z.write(os.path.join(r,f), os.path.relpath(os.path.join(r,f),'plugin-package')) for r,_,fs in os.walk('plugin-package') for f in sorted(fs)]; z.close()\""
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.0.0",
+    "@types/node": "^22.10.0",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
