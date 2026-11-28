@@ -1,21 +1,28 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
-  "name": "io.github.YoMio-Tech-Inc/rubii-roleplay-mcp",
-  "description": "Local MCP server for Character Card V2/V3 validation, roleplay context budgeting, safe HTML/CSS status-bar regex templates, and character prompt linting.",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.rubii/rubii-roleplay-mcp",
+  "title": "Rubii Story Worldbuilder & Roleplay MCP",
+  "description": "Interactive fiction worldbuilder, Character Card V2/V3 audit, 24K memory budget & Styles/Regex MCP.",
+  "version": "1.0.0",
+  "websiteUrl": "https://rubii.ai",
+  "icons": [
+    {
+      "src": "https://rubii.ai/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    }
+  ],
   "repository": {
     "url": "https://github.com/YoMio-Tech-Inc/rubii-roleplay-mcp",
-    "source": "github"
+    "source": "github",
+    "id": "1474544080"
   },
-  "version": "1.0.0",
-  "packages": [
+  "remotes": [
     {
-      "registryType": "npm",
-      "registryBaseUrl": "https://registry.npmjs.org",
-      "identifier": "rubii-roleplay-mcp",
-      "version": "1.0.0",
-      "transport": {
-        "type": "stdio"
-      }
+      "type": "streamable-http",
+      "url": "https://mcp.rubii.ai/mcp"
     }
   ]
 }
