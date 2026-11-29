@@ -1,6 +1,7 @@
 # rubii-roleplay-mcp
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![npm version](https://img.shields.io/npm/v/rubii-roleplay-mcp.svg)](https://www.npmjs.com/package/rubii-roleplay-mcp)
 [![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-ai.rubii%2Frubii--roleplay--mcp-5B5BD6.svg)](https://registry.modelcontextprotocol.io/v0.1/servers/ai.rubii%2Frubii-roleplay-mcp/versions/latest)
 [![YoMio-Tech-Inc/rubii-roleplay-mcp MCP server](https://glama.ai/mcp/servers/YoMio-Tech-Inc/rubii-roleplay-mcp/badges/score.svg)](https://glama.ai/mcp/servers/YoMio-Tech-Inc/rubii-roleplay-mcp)
 [![Node.js >= 20](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org)
@@ -60,6 +61,27 @@ claude mcp add --transport http rubii-roleplay https://mcp.rubii.ai/mcp
 | `lint_character_prompt` | Audits character prompts for macro errors (`{char}`, `{{ user }}`, unclosed `{{`), conflicting POV instructions, negative-constraint overload, duplicated lines, token bloat, and opening messages that narrate `{{user}}` actions. |
 | `get_rubii_platform_guide` | Returns accurate, machine-readable public platform documentation, supported languages, canonical URL patterns, and creator workflows aligned with [rubii.ai/llms.txt](https://rubii.ai/llms.txt). |
 
+### Local Setup via `npx` (Recommended)
+
+Run directly from [npm](https://www.npmjs.com/package/rubii-roleplay-mcp) with Node.js >= 20 (zero clone or build step required):
+
+```json
+{
+  "mcpServers": {
+    "rubii-roleplay": {
+      "command": "npx",
+      "args": ["-y", "rubii-roleplay-mcp"]
+    }
+  }
+}
+```
+
+Or install globally:
+
+```bash
+npm install -g rubii-roleplay-mcp
+```
+
 ### Local Setup (From Source)
 
 ```bash
@@ -113,7 +135,11 @@ npm test
 
 ## Related Open-Source Tool
 
-Looking for a zero-dependency CLI & TypeScript library to read/write PNG `tEXt` (`chara` / `ccv3`) metadata chunks and convert Character Card V1/V2/V3 files? Check out [`character-card-toolkit`](https://github.com/YoMio-Tech-Inc/character-card-toolkit).
+Looking for a zero-dependency CLI, TypeScript library, and **100% offline Manifest V3 browser extension** to read/write PNG `tEXt` (`chara` / `ccv3`) metadata chunks and convert Character Card V1/V2/V3 files? Check out [`character-card-toolkit`](https://github.com/YoMio-Tech-Inc/character-card-toolkit):
+
+- **Chrome Web Store**: [Character Card & Story Toolkit](https://chromewebstore.google.com/detail/character-card-story-tool/fgbjopkakhlhobkbaphpdepmkpndlngd)
+- **npm Package**: [`character-card-toolkit`](https://www.npmjs.com/package/character-card-toolkit) (`npx character-card-toolkit`)
+- **Web Converter**: [rubii.ai/tools/character-card-converter](https://rubii.ai/tools/character-card-converter)
 
 ---
 

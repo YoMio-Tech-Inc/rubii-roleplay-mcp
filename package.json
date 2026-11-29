@@ -15,7 +15,7 @@
     "interactive-storytelling",
     "rubii-ai"
   ],
-  "homepage": "https://github.com/YoMio-Tech-Inc/rubii-roleplay-mcp#readme",
+  "homepage": "https://rubii.ai",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/YoMio-Tech-Inc/rubii-roleplay-mcp.git"
@@ -29,7 +29,7 @@
   "main": "./dist/server.js",
   "types": "./dist/server.d.ts",
   "bin": {
-    "rubii-roleplay-mcp": "./dist/index.js"
+    "rubii-roleplay-mcp": "dist/index.js"
   },
   "files": [
     "dist",
