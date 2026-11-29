@@ -147,7 +147,7 @@ Looking for a zero-dependency CLI, TypeScript library, and **100% offline Manife
 
 Released under the [MIT License](LICENSE).
 
-Built & maintained by the team behind **[Rubii AI](https://rubii.ai)** — step inside a living novel world with frontier model choice, 24K context with editable Story Memo, Styles & Regex custom layouts, and Character Card V2/V3 workflows.
+Built & maintained by the team behind **[Rubii AI](https://rubii.ai)** — step inside a living novel world with frontier model choice, ultra-long memory that never forgets (up to 300K+ context & editable Story Memo), Styles & Regex custom layouts, and Character Card V2/V3 workflows.
 
 - Website: <https://rubii.ai>
 - Machine-readable platform documentation: <https://rubii.ai/llms.txt>
