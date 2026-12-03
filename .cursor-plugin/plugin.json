@@ -1,0 +1,24 @@
+{
+  "name": "rubii-story-worldbuilder",
+  "displayName": "Rubii Story Worldbuilder",
+  "version": "1.0.0",
+  "description": "Craft living interactive fiction story worlds, generate sandbox-safe Styles & Regex status bars, audit Character Card V1/V2/V3 JSON files, and plan ultra-long Story Memo memory allocations with Rubii AI.",
+  "author": {
+    "name": "YoMio Tech Limited",
+    "email": "business@rubii.ai"
+  },
+  "homepage": "https://rubii.ai",
+  "repository": "https://github.com/YoMio-Tech-Inc/rubii-roleplay-mcp",
+  "license": "MIT",
+  "keywords": [
+    "interactive-fiction",
+    "worldbuilding",
+    "storytelling",
+    "roleplay",
+    "character-card",
+    "regex",
+    "mcp",
+    "rubii"
+  ],
+  "logo": "assets/logo.svg"
+}
