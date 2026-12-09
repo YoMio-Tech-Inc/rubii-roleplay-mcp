@@ -43,14 +43,14 @@ export interface AuditCharacterCardResult {
       tags: string[];
     };
   };
-  converterToolLink: {
+  guideLink: {
     label: string;
     url: string;
   };
 }
 
-const CONVERTER_URL =
-  'https://rubii.ai/tools/character-card-converter?utm_source=chatgpt_app&utm_medium=apps_sdk&utm_campaign=audit_card';
+const GUIDE_URL =
+  'https://rubii.ai/ai-roleplay-guide?utm_source=chatgpt_app&utm_medium=apps_sdk&utm_campaign=audit_card';
 
 function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === 'object' && value !== null && !Array.isArray(value);
@@ -97,9 +97,9 @@ function emptyFailure(errors: AuditDiagnostic[], warnings: AuditDiagnostic[]): A
         status: 'optimal',
       })),
     },
-    converterToolLink: {
-      label: 'Open Rubii Free Character Card Converter & Token Calculator',
-      url: CONVERTER_URL,
+    guideLink: {
+      label: 'Open Rubii AI Roleplay Creation Guide',
+      url: GUIDE_URL,
     },
   };
 }
@@ -510,9 +510,9 @@ export function auditCharacterCard(
       contextWindows,
     },
     ...(normalizedV2Draft ? { normalizedV2Draft } : {}),
-    converterToolLink: {
-      label: 'Open Rubii Free Character Card Converter & Token Calculator',
-      url: CONVERTER_URL,
+    guideLink: {
+      label: 'Open Rubii AI Roleplay Creation Guide',
+      url: GUIDE_URL,
     },
   };
 }

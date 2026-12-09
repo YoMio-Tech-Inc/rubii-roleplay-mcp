@@ -133,21 +133,11 @@ npm test
 
 ---
 
-## Related Open-Source Tool
-
-Looking for a zero-dependency CLI, TypeScript library, and **100% offline Manifest V3 browser extension** to read/write PNG `tEXt` (`chara` / `ccv3`) metadata chunks and convert Character Card V1/V2/V3 files? Check out [`character-card-toolkit`](https://github.com/YoMio-Tech-Inc/character-card-toolkit):
-
-- **Chrome Web Store**: [Character Card & Story Toolkit](https://chromewebstore.google.com/detail/character-card-story-tool/fgbjopkakhlhobkbaphpdepmkpndlngd)
-- **npm Package**: [`character-card-toolkit`](https://www.npmjs.com/package/character-card-toolkit) (`npx character-card-toolkit`)
-- **Web Converter**: [rubii.ai/tools/character-card-converter](https://rubii.ai/tools/character-card-converter)
-
----
-
 ## License & Maintainers
 
 Released under the [MIT License](LICENSE).
 
-Built & maintained by the team behind **[Rubii AI](https://rubii.ai)** — step inside a living novel world with frontier model choice, ultra-long memory that never forgets (up to 300K+ context & editable Story Memo), Styles & Regex custom layouts, and Character Card V2/V3 workflows.
+Built & maintained by the team behind **[Rubii AI](https://rubii.ai)** — step inside a living novel world with frontier model choice, ultra-long editable memory (up to 300K+ context & Story Memo), Styles & Regex custom layouts, and multi-language interactive storytelling.
 
 - Website: <https://rubii.ai>
 - Machine-readable platform documentation: <https://rubii.ai/llms.txt>

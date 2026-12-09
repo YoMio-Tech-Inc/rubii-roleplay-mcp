@@ -82,7 +82,6 @@ const FULL_GUIDE: Required<RubiiPlatformGuide> = {
     visualFormatting:
       'Use sandbox-safe HTML + inline CSS status blocks paired with deterministic regex rules (generateable via the generate_status_bar_regex tool).',
     openSourceTooling: [
-      'https://github.com/YoMio-Tech-Inc/character-card-toolkit',
       'https://github.com/YoMio-Tech-Inc/rubii-roleplay-mcp',
     ],
   },

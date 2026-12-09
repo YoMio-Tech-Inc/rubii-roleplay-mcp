@@ -147,13 +147,6 @@ const CORE_EN_GUIDES: GuideLink[] = [
     category: 'creator_rewards',
   },
   {
-    title: 'Free Character Card Converter & Token Calculator',
-    url: withUtm('https://rubii.ai/tools/character-card-converter'),
-    summary:
-      'Local browser utility to inspect, validate, and convert Character Card V1/V2/V3 PNG and JSON files and estimate 8K–32K token budgets.',
-    category: 'migration_tools',
-  },
-  {
     title: 'Setting Guard: Character Protection Engineering',
     url: withUtm('https://rubii.ai/blog/setting-guard'),
     summary: 'How Rubii protects original creator settings against prompt-extraction theft.',
